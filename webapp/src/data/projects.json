@@ -2924,5 +2924,14 @@
     "methods_checked_by_hand": true,
     "donation_page": "https://i2pd.website/#donations",
     "description": "C++ implementation of the I2P network"
+  },
+  {
+    "name": "Network Doctor",
+    "link": "https://networkdoctor.dev/",
+    "tags": ["networking", "cli", "tui", "linux", "macos", "windows"],
+    "payment_methods": ["github", "kofi"],
+    "methods_checked_by_hand": false,
+    "donation_page": "https://github.com/heymaikol/network-doctor#support",
+    "description": "Free, open-source terminal network troubleshooting with plain-English diagnoses."
   }
 ]
